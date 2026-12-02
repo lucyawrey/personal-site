@@ -46,6 +46,7 @@ projects:
   - name: Soul Tabletop
     years: 2026 – present
     status: In development
+    image: /projects/soul-tabletop.png
     stack: [Nuxt 4, Vue 3, TypeScript, PostgreSQL]
     summary: >-
       An open-source web-based virtual tabletop. An in-development version is available at
@@ -62,6 +63,7 @@ projects:
   - name: Project Comet
     years: 2024 – present
     status: Playable prototype
+    image: /projects/project-comet.png
     stack: [.NET 10, C#, Unity, WebSockets]
     summary: >-
       An experimental framework for small-scale MMORPGs. It's built on a full .NET stack, with a custom
@@ -78,6 +80,7 @@ projects:
   - name: Placefinder
     years: 2026 – present
     status: "[status]"
+    image: /projects/placefinder.png
     stack: [Rust, Bevy]
     summary: >-
       An experimental metaverse-like web browser for 3D experiences.
