@@ -13,6 +13,7 @@ export interface Project {
   summary: string;
   details: string[];
   links: Link[];
+  image?: string;
 }
 
 export interface Job {

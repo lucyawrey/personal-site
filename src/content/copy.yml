@@ -14,8 +14,10 @@ profile:
   # Also the page's meta description.
   intro: >-
     I'm a full-stack software engineer with 4.5+ years of professional experience building production
-    web apps on C#/.NET, JavaScript/TypeScript/Node and Microsoft Azure. I've been programming since 2014. I'm currently building projects with the
-    help of AI coding agents, focusing on keeping core architecture decisions and final code review in my hands.
+    web applications primarily using C#/.NET, JavaScript/TypeScript/Node and Microsoft Azure. I led a
+    six-person team as an interim tech lead. I've been programming since 2014. I'm currently building
+    software projects with the help of AI agents, with a focus on owning architecture decisions.
+    [removed: keeping final code review in my hands]
 
 sections:
   projects:
@@ -46,13 +48,13 @@ projects:
     status: In development
     stack: [Nuxt 4, Vue 3, TypeScript, PostgreSQL]
     summary: >-
-      An open-source web-based virtual tabletop that is the successor to Lantern. An in-development
-      version is available at soultabletop.com.
+      An open-source web-based virtual tabletop. An in-development version is available at
+      soultabletop.com.
     details:
-      - Users can write their own game character sheets in a custom markup language with support for formulas and dice rolls.
+      - "Users can write their own game character sheets in a custom markup language and share them with other users. [removed: support for formulas and dice rolls]"
       - Includes an account system with per-resource permissions.
-      - Built-in support for the Pathfinder game system.
-      - Built with AI coding agents.
+      - "[removed: built-in support for the Pathfinder game system]"
+      - "[removed: built with AI coding agents]"
     links:
       - { label: soultabletop.com, href: "https://soultabletop.com" }
       - { label: Source, href: "https://github.com/lucyawrey/soultabletop" }
@@ -62,42 +64,45 @@ projects:
     status: Playable prototype
     stack: [.NET 10, C#, Unity, WebSockets]
     summary: >-
-      An experimental framework for small-scale MMOs. Includes an authoritative .NET 10 game server that
-      talks to clients over WebSockets, a Unity package for building clients, and ShapeLand, a playable
-      prototype game built on top of it that runs on desktop PCs and in the browser.
+      An experimental framework for small-scale MMORPGs. It's built on a full .NET stack, with a custom
+      .NET authoritative game server and a Unity package for building clients. Networking is done over
+      WebSockets.
     details:
-      - Successfully load-tested ShapeLand with 300 simulated players on AWS.
-      - Earlier prototypes were in Rust.
-      - Built its most recent version with AI coding agents.
+      - "ShapeLand is a prototype browser game built on top of Project Comet. It is currently deployed on AWS and can be played at shapeland.lucyawrey.com. [removed: also runs on desktop PCs]"
+      - "[removed: load-tested ShapeLand with 300 simulated players on AWS]"
+      - "[removed: earlier prototypes were in Rust]"
+      - "[removed: built its most recent version with AI coding agents]"
     links:
       - { label: Try ShapeLand, href: "https://shapeland.lucyawrey.com" }
 
-  - name: Lantern
-    years: 2019 – 2024
-    status: Predecessor to Soul Tabletop
-    stack: [Next.js, TypeScript, PostgreSQL, GraphQL]
+  - name: Placefinder
+    years: 2026 – present
+    status: "[status]"
+    stack: [Rust, Bevy]
     summary: >-
-      I co-developed an early-stage virtual tabletop for the web. It is the predecessor to Soul
-      Tabletop.
-    details: []
-    links: []
+      An experimental metaverse-like web browser for 3D experiences.
+    details:
+      - It currently has desktop clients for Mac, Windows, and Linux and can open 3D game experiences over HTTP.
+      - Includes a built-in MCP server.
+    links:
+      - { label: Source, href: "https://github.com/lucyawrey/placefinder" }
 
 otherProjects: >-
-  A Minecraft modpack with custom Java and Kotlin mods, a visual novel in Godot, an N64 game recompilation, and this site, my
-  Next.js portfolio.
+  This site (Next.js), Lantern Tabletop (Soul Tabletop's predecessor), a visual novel built in Godot,
+  Minecraft mods written in Kotlin [removed: a modpack, Java mods], and an N64 game recompilation.
 
 experience:
   - company: The Really Useful Information Company (TRUIC)
     title: Software Engineer → Interim Technical Team Lead
     dates: February 2019 – October 2023
     bullets:
-      - Built on top of and maintained an internal CMS that powered three public websites (How To Start An LLC, Startup Savant, and truic.com). The CMS uses an ASP.NET backend, a Vue.js frontend, is backed by Cosmos DB, and is deployed on Azure App Service.
-      - Shipped full-stack features from prototype to production. Built the database, data model, API endpoints, and frontend UI.
-      - Built backend services for the public sites and worked on frontend code for their most interactive features, including our business logo generator and business name generator.
-      - Led a partial move of older JavaScript components to React and TypeScript.
-      - Ran Azure deployments, scaling, and performance tuning through CI/CD pipelines.
-      - Wrote Python scripts for the site analytics pipeline and built reports in Google Analytics and Power BI. Used traffic and affiliate click-through metrics to decide which features to build and improve.
-      - "Interim Technical Team Lead (2022 – 2023): after the CTO left, led our six-person development team. Ran code review, planned projects, worked on architecture for new features, and kept existing products running smoothly."
+      - "Maintained and developed full-stack features for an internal CMS that powered three core public websites: How To Start An LLC, Startup Savant, and truic.com. The CMS is built on an ASP.NET backend, a Vue.js frontend, and a Cosmos DB database, and is deployed on Microsoft Azure. [removed: Azure App Service]"
+      - "[removed: shipped full-stack features from prototype to production, building the database, data model, API endpoints, and frontend UI]"
+      - Built backend services (also ASP.NET) for the public websites and worked on frontend for their most script-heavy features, including the AI-powered business logo generator and business name generator.
+      - Led a partial migration of older JavaScript components to modern React and TypeScript.
+      - Configured, ran, and monitored Azure deployments with CI/CD pipelines. Worked on production scaling and performance tuning.
+      - Authored Python scripts for the websites' analytics pipelines, integrating both Google Analytics and Power BI. Used site traffic and affiliate link click-through metrics to decide which features to build or improve.
+      - "Interim Technical Team Lead (2022 – 2023): after the CTO left, led a six-person development team. Did code review, planned projects, worked on architecture for new features, and kept existing products running smoothly."
     sites:
       - { label: How To Start An LLC, href: "https://howtostartanllc.com" }
       - { label: Startup Savant, href: "https://startupsavant.com" }
@@ -109,7 +114,7 @@ education:
     detail: Completed three years toward a B.S. in Computer Science
   - school: Washtenaw Technical Middle College
     dates: 2014 – 2017
-    detail: High school diploma through a dual-enrollment program with Washtenaw Community College, studying computer science. Credits transferred to EMU
+    detail: "High school diploma plus college credit through a dual-enrollment program with Washtenaw Community College [removed: studying computer science; credits transferred to EMU]"
 
 skills:
   - group: Languages
@@ -119,15 +124,15 @@ skills:
   - group: Frontend
     items: [Vue.js, Nuxt, React, Next.js, Tailwind CSS]
   - group: Data
-    items: [Azure Cosmos DB, PostgreSQL, SQLite, Google Analytics, Power BI]
+    items: [Azure Cosmos DB (NoSQL), PostgreSQL, SQLite, Google Analytics, Power BI]
   - group: Testing
     items: [xUnit, Jest, Vitest]
   - group: DevOps
-    items: [Microsoft Azure, AWS, CI/CD pipelines, GitHub Actions]
+    items: [Microsoft Azure, AWS, GitHub Actions, "[removed: CI/CD pipelines]"]
   - group: AI coding agents
-    items: [Claude Code, Gemini, GitHub Copilot]
+    items: [Claude Code, GitHub Copilot, "[removed: Gemini]"]
   - group: Leadership
-    items: [Tech team lead, Software architecture, Project planning, Code review, Documentation]
+    items: [Team leadership, Software architecture, Project planning, Code review, Documentation]
 
 footer:
   builtWith: Built with Next.js and Tailwind CSS

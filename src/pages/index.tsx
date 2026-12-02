@@ -89,6 +89,16 @@ function Home() {
           <div className="grid gap-6">
             {projects.map((project) => (
               <article key={project.name} className={card}>
+                {project.image && (
+                  <img
+                    src={project.image}
+                    alt={`Screenshot of ${project.name}`}
+                    width={1600}
+                    height={900}
+                    loading="lazy"
+                    className="mb-5 h-auto w-full rounded-lg border border-slate-200 dark:border-slate-800"
+                  />
+                )}
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                   <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
                     {project.name}
