@@ -21,22 +21,14 @@ profile:
 
 sections:
   projects:
-    eyebrow: What I'm building
     title: Projects
   experience:
-    eyebrow: Where I've worked
     title: Experience
+  education:
+    title: Education
   skills:
-    eyebrow: What I work with
     title: Skills
-  contact:
-    eyebrow: Contact
-    title: Get in touch
-    text: >-
-      I'm open to backend and full-stack roles, remote or hybrid near Ann Arbor and Ypsilanti. The
-      best way to reach me is email.
   terminal:
-    eyebrow: Just for fun
     title: Try the terminal
     # The terminal's help hint from text.json goes between these.
     textBefore: Prefer a command line?
@@ -91,8 +83,11 @@ projects:
       - { label: Source, href: "https://github.com/lucyawrey/placefinder" }
 
 otherProjects: >-
-  This site (Next.js), Lantern Tabletop (Soul Tabletop's predecessor), a visual novel built in Godot,
-  Minecraft mods written in Kotlin [removed: a modpack, Java mods], and an N64 game recompilation.
+  [This site](https://github.com/lucyawrey/personal-site) (Next.js),
+  [Lantern Tabletop](https://github.com/lucyawrey/lantern-api) (Soul Tabletop's predecessor),
+  [a visual novel built in Godot](https://github.com/lucyawrey/MagicalGirlPastelStarshower),
+  [Minecraft mods written in Kotlin](https://github.com/lucyawrey/cobbleblock) [removed: a modpack,
+  Java mods], and an N64 game recompilation.
 
 experience:
   - company: The Really Useful Information Company (TRUIC)
