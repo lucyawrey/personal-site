@@ -13,9 +13,8 @@ profile:
     linkedin: https://www.linkedin.com/in/lucyawrey
   # Also the page's meta description.
   intro: >-
-    Hi, I'm a full-stack software engineer with 4.5+ years of professional experience building production
-    web applications who has been programming most of my life. I am currently building cool
-    software projects with the help of AI agents, while focusing on improving my own software architecture skills.
+    Hi, I'm a full-stack software engineer with 4.5+ years of professional experience building production web applications who has been programming most of my life.
+    I am currently building cool software projects with the help of AI agents.
 
 sections:
   projects:
