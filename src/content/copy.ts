@@ -13,6 +13,7 @@ export interface Project {
   summary: string;
   details: string[];
   links: Link[];
+  image?: string;
 }
 
 export interface Job {
@@ -24,7 +25,6 @@ export interface Job {
 }
 
 interface Section {
-  eyebrow: string;
   title: string;
 }
 
@@ -43,8 +43,8 @@ interface Copy {
   sections: {
     projects: Section;
     experience: Section;
+    education: Section;
     skills: Section;
-    contact: Section & { text: string };
     terminal: Section & { textBefore: string; textAfter: string };
   };
   projects: Project[];

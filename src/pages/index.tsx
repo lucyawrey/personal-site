@@ -25,6 +25,25 @@ const card =
 const tag =
   "rounded-full bg-slate-100 px-2.5 py-0.5 text-sm text-slate-700 dark:bg-slate-800 dark:text-slate-300";
 
+function renderLinks(text: string) {
+  const parts = text.split(/\[([^\]]+)\]\((https?:[^)]+)\)/);
+  return parts.map((part, i) => {
+    if (i % 3 === 0) return part;
+    if (i % 3 === 2) return null;
+    return (
+      <a
+        key={i}
+        href={parts[i + 1]}
+        target="_blank"
+        rel="noreferrer"
+        className="underline hover:text-blue-600"
+      >
+        {part}
+      </a>
+    );
+  });
+}
+
 function Home() {
   return (
     <Layout>
@@ -85,10 +104,27 @@ function Home() {
           </div>
         </div>
 
-        <Section id="projects" title={sections.projects.title} eyebrow={sections.projects.eyebrow}>
+        <Section id="projects" title={sections.projects.title}>
           <div className="grid gap-6">
             {projects.map((project) => (
               <article key={project.name} className={card}>
+                {project.image && (
+                  <a
+                    href={project.links[0]?.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mb-5 block"
+                  >
+                    <img
+                      src={project.image}
+                      alt={`Screenshot of ${project.name}`}
+                      width={1600}
+                      height={900}
+                      loading="lazy"
+                      className="h-60 w-full rounded-lg border border-slate-200 object-cover object-top dark:border-slate-800"
+                    />
+                  </a>
+                )}
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                   <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
                     {project.name}
@@ -133,15 +169,11 @@ function Home() {
           </div>
           <p className="mt-6">
             <span className="font-semibold text-slate-900 dark:text-white">Also: </span>
-            {otherProjects}
+            {renderLinks(otherProjects)}
           </p>
         </Section>
 
-        <Section
-          id="experience"
-          title={sections.experience.title}
-          eyebrow={sections.experience.eyebrow}
-        >
+        <Section id="experience" title={sections.experience.title}>
           {experience.map((job) => (
             <article key={job.company} className={card}>
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -174,24 +206,28 @@ function Home() {
               </p>
             </article>
           ))}
-
-          <h3 className="mt-10 text-lg font-semibold text-slate-900 dark:text-white">Education</h3>
-          <ul className="mt-3 space-y-3">
-            {education.map((item) => (
-              <li key={item.school}>
-                <span className="font-medium text-slate-900 dark:text-white">{item.school}</span>{" "}
-                <span className="text-sm text-slate-500 dark:text-slate-400">{item.dates}</span>
-                <br />
-                {item.detail}
-              </li>
-            ))}
-          </ul>
         </Section>
 
-        <Section id="skills" title={sections.skills.title} eyebrow={sections.skills.eyebrow}>
+        <Section id="education" title={sections.education.title}>
+          <div className="grid gap-6">
+            {education.map((item) => (
+              <article key={item.school} className={card}>
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
+                    {item.school}
+                  </h3>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">{item.dates}</p>
+                </div>
+                <p className="mt-3 leading-relaxed">{item.detail}</p>
+              </article>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="skills" title={sections.skills.title}>
           <dl className="grid gap-6 sm:grid-cols-2">
             {skills.map(({ group, items }) => (
-              <div key={group}>
+              <div key={group} className={card}>
                 <dt className="font-semibold text-slate-900 dark:text-white">{group}</dt>
                 <dd className="mt-2 flex flex-wrap gap-2">
                   {items.map((item) => (
@@ -205,23 +241,7 @@ function Home() {
           </dl>
         </Section>
 
-        <Section id="contact" title={sections.contact.title} eyebrow={sections.contact.eyebrow}>
-          <div className={card}>
-            <p className="text-lg">{sections.contact.text}</p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a href={`mailto:${profile.email}`} className={primaryButton}>
-                <EnvelopeIcon className="h-5 w-5" aria-hidden="true" />
-                {profile.email}
-              </a>
-              <a href={profile.resume} className={secondaryButton}>
-                <DocumentArrowDownIcon className="h-5 w-5" aria-hidden="true" />
-                Resume (PDF)
-              </a>
-            </div>
-          </div>
-        </Section>
-
-        <Section id="terminal" title={sections.terminal.title} eyebrow={sections.terminal.eyebrow}>
+        <Section id="terminal" title={sections.terminal.title}>
           <p className="mb-4 text-lg">
             {sections.terminal.textBefore} {Text.terminalHelp} {sections.terminal.textAfter}
           </p>
