@@ -89,7 +89,7 @@ experience:
     title: Software Engineer → Interim Technical Team Lead
     dates: February 2019 – October 2023
     bullets:
-      - "Maintained and developed full-stack features for an internal CMS that powered three core public websites: How To Start An LLC, Startup Savant, and truic.com. The CMS is built on an ASP.NET backend, a Vue.js frontend, and a Cosmos DB database, and is deployed on Microsoft Azure.
+      - "Maintained and developed full-stack features for an internal CMS that powered three core public websites: How To Start An LLC, Startup Savant, and truic.com. The CMS is built on an ASP.NET backend, a Vue.js frontend, and a Cosmos DB database, and is deployed on Microsoft Azure."
       - Built backend services (also ASP.NET) for the public websites and worked on frontend for their most script-heavy features, including the AI-powered business logo generator and business name generator.
       - Led a partial migration of older JavaScript components to modern React and TypeScript.
       - Configured, ran, and monitored Azure deployments with CI/CD pipelines. Worked on production scaling and performance tuning.
