@@ -79,9 +79,8 @@ projects:
 otherProjects: >-
   [This site](https://github.com/lucyawrey/personal-site) (Next.js),
   [Lantern Tabletop](https://github.com/lucyawrey/lantern-api) (Soul Tabletop's predecessor),
-  [a visual novel built in Godot](https://github.com/lucyawrey/MagicalGirlPastelStarshower),
-  [Minecraft mods written in Kotlin](https://github.com/lucyawrey/cobbleblock) <<removed: a modpack,
-  Java mods>>, and an N64 game recompilation.
+  [a visual novel](https://github.com/lucyawrey/MagicalGirlPastelStarshower),
+  [Minecraft mods written in Kotlin](https://github.com/lucyawrey/cobbleblock)
 
 experience:
   - company: The Really Useful Information Company (TRUIC)
