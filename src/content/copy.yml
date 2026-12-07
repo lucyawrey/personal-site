@@ -13,11 +13,9 @@ profile:
     linkedin: https://www.linkedin.com/in/lucyawrey
   # Also the page's meta description.
   intro: >-
-    I'm a full-stack software engineer with 4.5+ years of professional experience building production
-    web applications primarily using C#/.NET, JavaScript/TypeScript/Node and Microsoft Azure. I led a
-    six-person team as an interim tech lead. I've been programming since 2014. I'm currently building
-    software projects with the help of AI agents, with a focus on owning architecture decisions.
-    [removed: keeping final code review in my hands]
+    Hi, I'm a full-stack software engineer with 4.5+ years of professional experience building production
+    web applications who has been programming most of my life. I am currently building cool
+    software projects with the help of AI agents, while focusing on improving my own software architecture skills.
 
 sections:
   projects:
@@ -37,17 +35,16 @@ sections:
 projects:
   - name: Soul Tabletop
     years: 2026 – present
-    status: In development
+    status: Live demo
     image: /projects/soul-tabletop.png
-    stack: [Nuxt 4, Vue 3, TypeScript, PostgreSQL]
+    stack: [Nuxt, Vue, TypeScript, PostgreSQL]
     summary: >-
-      An open-source web-based virtual tabletop. An in-development version is available at
+      An open-source web-based virtual tabletop. A live demo version is available at
       soultabletop.com.
     details:
-      - "Users can write their own game character sheets in a custom markup language and share them with other users. [removed: support for formulas and dice rolls]"
-      - Includes an account system with per-resource permissions.
-      - "[removed: built-in support for the Pathfinder game system]"
-      - "[removed: built with AI coding agents]"
+      - Users can write their own game character sheets in a custom markup language and share them with others with per-resource permissions.
+      - There is a custom formula system with support for dice rolling.
+      - Includes built-in support for the Pathfinder 2nd Edition game system.
     links:
       - { label: soultabletop.com, href: "https://soultabletop.com" }
       - { label: Source, href: "https://github.com/lucyawrey/soultabletop" }
@@ -56,22 +53,20 @@ projects:
     years: 2024 – present
     status: Playable prototype
     image: /projects/project-comet.png
-    stack: [.NET 10, C#, Unity, WebSockets]
+    stack: [.NET/C#, Unity, WebSockets]
     summary: >-
       An experimental framework for small-scale MMORPGs. It's built on a full .NET stack, with a custom
       .NET authoritative game server and a Unity package for building clients. Networking is done over
       WebSockets.
     details:
-      - "ShapeLand is a prototype browser game built on top of Project Comet. It is currently deployed on AWS and can be played at shapeland.lucyawrey.com. [removed: also runs on desktop PCs]"
-      - "[removed: load-tested ShapeLand with 300 simulated players on AWS]"
-      - "[removed: earlier prototypes were in Rust]"
-      - "[removed: built its most recent version with AI coding agents]"
+      - It has a prototype browser game build on top of it called ShapeLand, which is currently deployed on AWS and playable at shapeland.lucyawrey.com.
+      - The repo contains early prototypes in Rust.
     links:
       - { label: Try ShapeLand, href: "https://shapeland.lucyawrey.com" }
 
   - name: Placefinder
     years: 2026 – present
-    status: "[status]"
+    status: "Playable prototype"
     image: /projects/placefinder.png
     stack: [Rust, Bevy]
     summary: >-
@@ -86,16 +81,15 @@ otherProjects: >-
   [This site](https://github.com/lucyawrey/personal-site) (Next.js),
   [Lantern Tabletop](https://github.com/lucyawrey/lantern-api) (Soul Tabletop's predecessor),
   [a visual novel built in Godot](https://github.com/lucyawrey/MagicalGirlPastelStarshower),
-  [Minecraft mods written in Kotlin](https://github.com/lucyawrey/cobbleblock) [removed: a modpack,
-  Java mods], and an N64 game recompilation.
+  [Minecraft mods written in Kotlin](https://github.com/lucyawrey/cobbleblock) <<removed: a modpack,
+  Java mods>>, and an N64 game recompilation.
 
 experience:
   - company: The Really Useful Information Company (TRUIC)
     title: Software Engineer → Interim Technical Team Lead
     dates: February 2019 – October 2023
     bullets:
-      - "Maintained and developed full-stack features for an internal CMS that powered three core public websites: How To Start An LLC, Startup Savant, and truic.com. The CMS is built on an ASP.NET backend, a Vue.js frontend, and a Cosmos DB database, and is deployed on Microsoft Azure. [removed: Azure App Service]"
-      - "[removed: shipped full-stack features from prototype to production, building the database, data model, API endpoints, and frontend UI]"
+      - "Maintained and developed full-stack features for an internal CMS that powered three core public websites: How To Start An LLC, Startup Savant, and truic.com. The CMS is built on an ASP.NET backend, a Vue.js frontend, and a Cosmos DB database, and is deployed on Microsoft Azure.
       - Built backend services (also ASP.NET) for the public websites and worked on frontend for their most script-heavy features, including the AI-powered business logo generator and business name generator.
       - Led a partial migration of older JavaScript components to modern React and TypeScript.
       - Configured, ran, and monitored Azure deployments with CI/CD pipelines. Worked on production scaling and performance tuning.
@@ -112,7 +106,7 @@ education:
     detail: Completed three years toward a B.S. in Computer Science
   - school: Washtenaw Technical Middle College
     dates: 2014 – 2017
-    detail: "High school diploma plus college credit through a dual-enrollment program with Washtenaw Community College [removed: studying computer science; credits transferred to EMU]"
+    detail: "High school diploma plus college credit through a dual-enrollment program with Washtenaw Community College"
 
 skills:
   - group: Languages
@@ -126,9 +120,9 @@ skills:
   - group: Testing
     items: [xUnit, Jest, Vitest]
   - group: DevOps
-    items: [Microsoft Azure, AWS, GitHub Actions, "[removed: CI/CD pipelines]"]
+    items: [Microsoft Azure, AWS, GitHub Actions]
   - group: AI coding agents
-    items: [Claude Code, GitHub Copilot, "[removed: Gemini]"]
+    items: [Claude Code, GitHub Copilot]
   - group: Leadership
     items: [Team leadership, Software architecture, Project planning, Code review, Documentation]
 
